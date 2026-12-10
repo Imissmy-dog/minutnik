@@ -44,6 +44,9 @@
                            FontSize="36"
                            FontWeight="Bold"
                            HorizontalAlignment="Center" />
+                <ListBox Name="HistoryList"
+                         Width="210"
+                         Height="100" />
             </StackPanel>
         </Grid>
 
